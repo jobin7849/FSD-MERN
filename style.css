@@ -1,0 +1,34 @@
+p{
+    border: 3px;
+    border-style: solid;
+    border-color: rgb(147, 81, 208);  
+
+}
+table{
+    border: 2px;
+    border-color: black;
+}
+#h{
+    background-color: brown;
+}
+h1{
+    color: blue;
+    text-align: center;
+    text-align: 50;
+    background-color: rgb(0, 255, 110);
+}
+th,td,table{
+    border: 3px solid red;
+    text-align: center;
+
+}
+th,td{
+    height: 20px;
+    width: 200px;
+}
+.class2{
+    background-color: rgb(36, 159, 122);
+    border: 3px solid black;
+    margin: 60px 40px 20px 30px;
+    padding: 20px;
+}
